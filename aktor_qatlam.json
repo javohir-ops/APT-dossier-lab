@@ -1,0 +1,45 @@
+{
+  "name": "Lazarus Group (G0032) - NavoiyTech qatlami",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.3.2",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Lazarus Group bo‘yicha ochiq manbalarda tasdiqlangan tanlangan Enterprise ATT&CK texnikalari. Qatlam to‘liq inventar emas; unda yo‘q texnika aktor undan foydalanmaydi degani emas.",
+  "metadata": [
+    { "name": "guruh", "value": "Lazarus Group (G0032)" },
+    { "name": "muallif", "value": "Javohir" },
+    { "name": "sana", "value": "2026-12-08" }
+  ],
+  "techniques": [
+    { "techniqueID": "T1566.002", "score": 2, "comment": "Email yoki LinkedIn muloqotidan so‘ng zararli ISO/fayl joylangan bulut havolasini yuborgan [2][6].", "enabled": true },
+    { "techniqueID": "T1566.001", "score": 1, "comment": "Nishonlarga zararli Word hujjatlari biriktirilgan email yuborgan [1][2].", "enabled": true },
+    { "techniqueID": "T1566.003", "score": 2, "comment": "LinkedIn Messaging orqali soxta ish takliflari bilan xodimlarga murojaat qilgan [2][6].", "enabled": true },
+    { "techniqueID": "T1204.002", "score": 2, "comment": "Foydalanuvchilarni soxta ish topshirig‘i sifatida taqdim etilgan Quiz1.exe va Quiz2.exe fayllarini ishga tushirishga undagan [2][6].", "enabled": true },
+    { "techniqueID": "T1059.005", "score": 1, "comment": "DOTM hujjatidagi VBA makros orqali zararli kodni bajargan va kodlangan DLL’ni ajratgan [2].", "enabled": true },
+    { "techniqueID": "T1059.001", "score": 1, "comment": "PowerShell buyruqlari bilan buzilgan qurbon muhitini o‘rgangan [2].", "enabled": true },
+    { "techniqueID": "T1547.001", "score": 1, "comment": "LNK fayllarini foydalanuvchining Startup papkasiga joylashtirib, qayta kirishda ishga tushishni ta’minlagan [2].", "enabled": true },
+    { "techniqueID": "T1053.005", "score": 2, "comment": "Masofaviy XSL skripti yoki VBS payloadni davriy bajarish uchun rejalashtirilgan vazifa yaratgan [2][3][6].", "enabled": true },
+    { "techniqueID": "T1087.002", "score": 1, "comment": "Buzilgan Active Directory serveridan xodimlar va administrator hisoblari ro‘yxatini olgan [2].", "enabled": true },
+    { "techniqueID": "T1071.001", "score": 2, "comment": "HTTP/HTTPS orqali hujumchi boshqaradigan C2 serverlari bilan aloqa qilgan [1][2][6].", "enabled": true },
+    { "techniqueID": "T1573.001", "score": 2, "comment": "C2 trafigini AES kaliti bilan shifrlagan [2][6].", "enabled": true },
+    { "techniqueID": "T1567.002", "score": 2, "comment": "Moslashtirilgan dbxcli yordamida o‘g‘irlangan ma’lumotlarni Dropbox’ga yuklagan [2][3].", "enabled": true },
+    { "techniqueID": "T1041", "score": 2, "comment": "Ma’lumotlarni zararlangan hostdan hujumchi boshqaradigan C2 serveriga chiqargan [2][6].", "enabled": true },
+    { "techniqueID": "T1574.002", "score": 1, "comment": "Qonuniy dastur jarayonidan foydalanib, zararli DLL’ni yonma-yon yuklash (DLL side-loading) usulini qo‘llagan [6].", "enabled": true },
+    { "techniqueID": "T1480", "score": 1, "comment": "Payload faqat mo‘ljallangan qurilmada ochilishi uchun ota-jarayon va muhit qiymatlarini tekshirgan [6].", "enabled": true }
+  ],
+  "gradient": {
+    "colors": ["#ffffff", "#ffe766", "#ff6666"],
+    "minValue": 1,
+    "maxValue": 3
+  },
+  "legendItems": [
+    { "label": "1 - Bitta manba", "color": "#ffffff" },
+    { "label": "2 - Ikki mustaqil manba", "color": "#ffe766" },
+    { "label": "3 - Ikki+ manba va oxirgi 2 yil ichidagi hisobot", "color": "#ff6666" }
+  ],
+  "showTacticsRow": true,
+  "showTechniqueIDs": true,
+  "showSubtechniques": true
+}
